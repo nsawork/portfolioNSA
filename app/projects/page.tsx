@@ -70,6 +70,8 @@ function ProjectCard({ project }: { project: Project }) {
         <img
           src={project.image}
           alt={project.title}
+          loading="lazy"
+          decoding="async"
           className={`${s.projectImage} ${project.imagePosition ?? ""}`}
         ></img>
 

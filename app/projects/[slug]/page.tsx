@@ -87,6 +87,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
   {project.video ? (
     <video
       src={project.video}
+      poster={project.image}
       className={s.projectImage}
       controls
       preload="metadata"

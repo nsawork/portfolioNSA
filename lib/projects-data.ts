@@ -32,6 +32,52 @@ export interface Project {
  */
 export const projects: Project[] = [
   {
+    id: "8",
+    title: "Sistema de Atendimento e Matrículas",
+    video: "/videos/matriculas.mp4",
+    slug: "sistema-matriculas",
+    description:
+      "Sistema web para uma instituição de ensino montar a oferta de turmas e os alunos fazerem a matrícula online, com as regras acadêmicas aplicadas automaticamente.",
+    detailedDescription:
+      "Projeto acadêmico desenvolvido em grupo no curso de Análise e Desenvolvimento de Sistemas. O sistema possui dois perfis: a instituição cadastra disciplinas com pré-requisitos, professores com carga máxima e monta a grade de turmas; o aluno consulta as ofertas, faz a matrícula, acompanha a própria grade de horários e informa o histórico de disciplinas concluídas. Construído com React e Firebase em uma arquitetura Serverless (Backend as a Service), sem servidor próprio: a autenticação fica no Firebase Authentication e os dados no Cloud Firestore, com atualização em tempo real e transações que impedem que dois alunos ocupem a última vaga ao mesmo tempo.",
+    image: "/matriculas.png",
+    imagePosition: "object-left",
+    tags: ["FullStack", "React", "Firebase", "Serverless", "Projeto em Grupo"],
+    status: "local",
+    techStack: [
+      "React",
+      "React Router",
+      "Bootstrap",
+      "Firebase Authentication",
+      "Cloud Firestore",
+      "JavaScript",
+      "Serverless (BaaS)",
+    ],
+    features: [
+      "Login e cadastro com perfis de aluno e instituição",
+      "Rotas protegidas por perfil",
+      "Cadastro de disciplinas com pré-requisitos (sem ciclos)",
+      "Cadastro de professores com carga máxima de turmas",
+      "Montagem da oferta de turmas em grade de horários",
+      "Matrícula com checagem de vagas, conflito de horário e pré-requisitos",
+      "Grade de horários do aluno e cancelamento de matrícula",
+      "Atualização das vagas em tempo real",
+    ],
+    learningOutcomes: [
+      "Arquitetura Serverless com Backend as a Service",
+      "Autenticação e controle de acesso com Firebase",
+      "Modelagem de dados NoSQL no Cloud Firestore",
+      "Transações para evitar conflitos em acessos simultâneos",
+      "Implementação de regras de negócio no front-end com React",
+      "Trabalho em equipe com Git e GitHub",
+    ],
+    links: {
+      github: "https://github.com/victrfiuza/trab",
+    },
+    author: "Projeto em grupo – ADS",
+    authorAvatar: "/Hexagonal.png",
+  },
+  {
   id: "1",
 
   title: "Website Fotógrafo",
