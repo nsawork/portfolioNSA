@@ -32,6 +32,51 @@ export interface Project {
  */
 export const projects: Project[] = [
   {
+    id: "2",
+    title: "MyCash: Controle de Despesas (TCC)",
+    video: "/videos/mycash-tcc.mp4",
+    slug: "painel-controle-financeiro",
+    description:
+      "Projeto de TCC: sistema web para controle de despesas pessoais com recomendações automáticas e o assistente Cashinho.",
+    detailedDescription:
+      "Sistema web desenvolvido como Trabalho de Conclusão de Curso em Análise e Desenvolvimento de Sistemas. Além de registrar receitas e despesas, o MyCash ajuda o usuário a mudar seus hábitos: ele define um limite de gastos do mês e metas de economia, separa mensalidades (faculdade, aluguel, luz) dos gastos livres e recebe recomendações geradas por um motor de regras (IA simbólica) que analisa os gastos e avisa quando algo foge do normal. As mensagens são apresentadas pelo Cashinho, um robô assistente animado. O sistema foi publicado na Vercel e avaliado por usuários reais com o questionário SUS, alcançando nota 71,4 em 7 avaliações válidas.",
+    image: "/mycash-cashinho.png",
+    tags: ["TCC", "FullStack", "IA por regras", "React", "Node.js", "MongoDB"],
+    status: "online",
+    techStack: [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Recharts",
+      "Node.js",
+      "Express",
+      "MongoDB Atlas",
+      "JWT Authentication",
+      "Vercel",
+    ],
+    features: [
+      "Assistente Cashinho com recomendações personalizadas",
+      "Motor de regras com 10 recomendações (alertas e incentivos)",
+      "Limite de gastos do mês e metas de economia",
+      "Separação entre mensalidades e gastos livres",
+      "Painel com gráficos e alertas do mês",
+      "Exportação para Excel e página de avaliação do sistema",
+    ],
+    learningOutcomes: [
+      "Arquitetura Full Stack com API REST",
+      "IA simbólica baseada em regras",
+      "Testes automatizados (19 de 19 aprovados)",
+      "Avaliação de usabilidade com usuários reais (SUS 71,4)",
+      "Deploy de front-end e API na Vercel com MongoDB Atlas",
+      "Pesquisa e escrita de artigo científico",
+    ],
+    links: {
+      visit: "https://mycash-tcc.vercel.app",
+    },
+    author: "MyCash · TCC ADS",
+    authorAvatar: "/Hexagonal.png",
+  },
+  {
     id: "8",
     title: "Sistema de Atendimento e Matrículas",
     video: "/videos/matriculas.mp4",
@@ -148,48 +193,6 @@ export const projects: Project[] = [
 
   authorAvatar: "/Hexagonal.png",
 },
-  {
-    id: "2",
-    title: "Painel Controle Financeiro",
-    video: "/videos/mycash.mp4",
-    slug: "painel-controle-financeiro",
-    description: "Sistema Full Stack para gerenciamento de despesas pessoais.",
-    detailedDescription:
-      "Aplicação Full Stack desenvolvida para controlar despesas e receitas de forma simples e intuitiva. O sistema permite fazer o cadastro e ter seu perfil para cadastrar transações, visualizar o histórico financeiro, organizar gastos por categoria e acompanhar o saldo em tempo real. O projeto foi desenvolvido com React no frontend, Node.js e Express no backend, utilizando MongoDB como banco de dados e autenticação JWT para proteger as informações dos usuários.",
-    image: "/mycashimage.png",
-    tags: ["FullStack", "SaaS", "MongoDB", "React", "Node.js"],
-    status: "local",
-    techStack: [
-      "React",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "REST API",
-      "JWT Authentication",
-      "CSS",
-    ],
-    features: [
-      "Cadastro de receitas e despesas",
-      "Autenticação segura com JWT",
-      "Dashboard financeiro",
-      "Categorias personalizadas",
-      "Histórico de transações",
-      "Saldo atualizado em tempo real",
-    ],
-    learningOutcomes: [
-      "Arquitetura Full Stack",
-      "Autenticação JWT",
-      "Criação de APIs REST",
-      "Integração entre Frontend e Backend",
-      "Modelagem de banco de dados MongoDB",
-      "Deploy de aplicações web",
-    ],
-    links: {
-      
-    },
-    author: "App Controle Financeiro",
-    authorAvatar: "/Hexagonal.png",
-  },
   {
     id: "3",
     title: "Portfólio Profissional",
