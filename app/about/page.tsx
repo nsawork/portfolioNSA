@@ -89,7 +89,8 @@ export default function AboutPage() {
               <section>
                 <h2 className={aboutPageStyles.sectionHeading}>Quem sou eu</h2>
                 <p className={aboutPageStyles.paragraph}>
-                  Olá! Sou Nicolas, Desenvolvedor Full Stack focado em
+                  Olá! Sou Nicolas, tenho 27 anos e sou Desenvolvedor Full
+                  Stack focado em
                   desenvolvimento web, automação e inteligência artificial.
                   Minha trajetória combina tecnologia, criatividade e
                   empreendedorismo por meio da criação de aplicações completas,
