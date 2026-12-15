@@ -231,8 +231,8 @@ export default function Sidebar(): React.ReactElement {
           <div className={s.mobileAvatarContainer}>
             <div className={s.mobileAvatar}>
               <Image
-                src="/Hexagonal.png"
-                alt="Nicolas Avatar"
+                src="/nicolas-foto.jpeg"
+                alt="Foto de Nicolas Sá"
                 width={40}
                 height={40}
                 className={s.mobileAvatarImage}
@@ -262,8 +262,8 @@ export default function Sidebar(): React.ReactElement {
         <div className={s.desktopAvatarContainer}>
           <div className={s.desktopAvatar}>
             <Image
-              src="/Hexagonal.png"
-              alt="Nicolas Avatar"
+              src="/nicolas-foto.jpeg"
+              alt="Foto de Nicolas Sá"
               width={48}
               height={48}
               className={s.desktopAvatarImage}
@@ -359,8 +359,8 @@ export default function Sidebar(): React.ReactElement {
               <div className={s.mobileAvatarContainer}>
                 <div className={s.mobileAvatar}>
                   <Image
-                    src="/Hexagonal.png"
-                    alt="Nicolas Avatar"
+                    src="/nicolas-foto.jpeg"
+                    alt="Foto de Nicolas Sá"
                     width={40}
                     height={40}
                     className={s.mobileAvatarImage}

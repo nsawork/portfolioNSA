@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { aboutPageStyles, commonStyles, styles } from "@/public/dummyStyles";
 import { BackgroundBeamsWithCollision } from "../components/ui/background-beams-with-collision";
@@ -20,6 +21,7 @@ export default function AboutPage() {
     "Node.js",
     "Express",
     "Flask",
+    ".NET",
     "MongoDB",
     "PostgreSQL",
     "SQLite",
@@ -49,7 +51,19 @@ export default function AboutPage() {
           </div>
 
           <div className={aboutPageStyles.contentWrapper}>
-            <span className={commonStyles.headerLabel}>Nicolas Sá</span>
+            <div className={aboutPageStyles.profileHeader}>
+              <div className={aboutPageStyles.profilePhotoRing}>
+                <Image
+                  src="/nicolas-foto.jpeg"
+                  alt="Foto de Nicolas Sá"
+                  width={256}
+                  height={256}
+                  className={aboutPageStyles.profilePhoto}
+                  priority
+                />
+              </div>
+              <span className={commonStyles.headerLabel}>Nicolas Sá</span>
+            </div>
             <div className={aboutPageStyles.interestsContainer}>
               {interests.map((interest, index) => (
                 <span key={interest} className={aboutPageStyles.interestItem}>
@@ -100,7 +114,9 @@ export default function AboutPage() {
                   voltadas à produtividade. Também exploro o uso de inteligência
                   artificial em aplicações e fluxos automatizados, buscando
                   integrar essas tecnologias a soluções digitais de maneira
-                  prática, eficiente e personalizada.
+                  prática, eficiente e personalizada. Atualmente também
+                  estudo C# e .NET, tecnologias muito usadas em sistemas
+                  corporativos.
                 </p>
                 <p className={aboutPageStyles.paragraph}>
                   Além da tecnologia, sou fundador do{" "}

@@ -65,6 +65,12 @@ const tools: Tool[] = [
   icon: "/antigravitys.jpg",
   href: "https://antigravity.google/",
 },
+{
+  name: ".NET",
+  category: "Desenvolvimento",
+  icon: "/dotnet.svg",
+  href: "https://dotnet.microsoft.com",
+},
 
 //  Automação
 {
@@ -198,8 +204,11 @@ export default function ToolsPage() {
                           alt={`${tool.name} logo`}
                           width={56}
                           height={56}
-                          // Vercel's image optimizer rejects .jfif files
-                          unoptimized={tool.icon.endsWith(".jfif")}
+                          // Vercel's image optimizer rejects .jfif and .svg files
+                          unoptimized={
+                            tool.icon.endsWith(".jfif") ||
+                            tool.icon.endsWith(".svg")
+                          }
                           className={toolsPageStyles.toolIcon}
                         />
                       </div>

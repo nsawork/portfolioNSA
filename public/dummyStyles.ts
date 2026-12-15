@@ -224,6 +224,13 @@ export const aboutPageStyles = {
   backgroundEffect: "absolute inset-0 rounded-xl overflow-hidden",
   contentWrapper: "relative z-10",
 
+  // Profile photo
+  profileHeader: "flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-7",
+  profilePhotoRing:
+    "shrink-0 rounded-full bg-gradient-to-br from-amber-400 via-amber-200/50 to-zinc-700 p-[3px] shadow-xl shadow-amber-500/10",
+  profilePhoto:
+    "h-28 w-28 rounded-full border-4 border-zinc-950 object-cover md:h-36 md:w-36",
+
   // Headings
   mainHeading:
     "text-5xl font-bold tracking-tight text-zinc-100 md:text-6xl lg:text-7xl",
