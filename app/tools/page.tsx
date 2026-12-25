@@ -71,6 +71,18 @@ const tools: Tool[] = [
   icon: "/dotnet.svg",
   href: "https://dotnet.microsoft.com",
 },
+{
+  name: "React",
+  category: "Desenvolvimento",
+  icon: "/react.svg",
+  href: "https://react.dev",
+},
+{
+  name: "TypeScript",
+  category: "Desenvolvimento",
+  icon: "/typescript.svg",
+  href: "https://www.typescriptlang.org",
+},
 
 //  Automação
 {
@@ -119,6 +131,32 @@ const tools: Tool[] = [
   icon: "/postmanpeg.jfif",
   href: "https://postman.com",
 },
+{
+  name: "Cloudinary",
+  category: "APIs",
+  icon: "/cloudinary.svg",
+  href: "https://cloudinary.com",
+},
+{
+  name: "EmailJS",
+  category: "APIs",
+  icon: "/emailjs.svg",
+  href: "https://www.emailjs.com",
+},
+
+//  Testes
+{
+  name: "xUnit",
+  category: "Testes",
+  icon: "/xunit.svg",
+  href: "https://xunit.net",
+},
+{
+  name: "Vitest",
+  category: "Testes",
+  icon: "/vitest.svg",
+  href: "https://vitest.dev",
+},
 
 //  Banco de Dados
 {
@@ -139,6 +177,12 @@ const tools: Tool[] = [
   icon: "/supabase.jpeg",
   href: "https://supabase.com/",
 },
+{
+  name: "Neon",
+  category: "Banco de Dados",
+  icon: "/neon.svg",
+  href: "https://neon.tech",
+},
 
 //  Deploy
 {
@@ -158,6 +202,18 @@ const tools: Tool[] = [
   category: "Deploy",
   icon: "/vercel.png",
   href: "https://vercel.com/",
+},
+{
+  name: "Docker",
+  category: "Deploy",
+  icon: "/docker.svg",
+  href: "https://www.docker.com",
+},
+{
+  name: "GitHub Actions",
+  category: "Deploy",
+  icon: "/githubactions.svg",
+  href: "https://github.com/features/actions",
 },
 ];
 

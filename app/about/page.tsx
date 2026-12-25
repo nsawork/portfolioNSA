@@ -21,15 +21,23 @@ export default function AboutPage() {
     "Node.js",
     "Express",
     "Flask",
+    "C#",
     ".NET",
     "MongoDB",
     "PostgreSQL",
+    "Neon",
     "SQLite",
     "REST API",
     "OpenAI API",
     "JWT",
     "Git",
     "Github",
+    "GitHub Actions",
+    "Docker",
+    "Cloudinary",
+    "EmailJS",
+    "xUnit",
+    "Vitest",
     "Vite",
     "CSS avançado",
     "Tailwind CSS",
@@ -117,7 +125,9 @@ export default function AboutPage() {
                   integrar essas tecnologias a soluções digitais de maneira
                   prática, eficiente e personalizada. Atualmente também
                   estudo C# e .NET, tecnologias muito usadas em sistemas
-                  corporativos.
+                  corporativos, e já as usei no back-end do Sá Surf Waves,
+                  com testes automatizados (xUnit e Vitest), Docker e
+                  integração contínua no GitHub Actions.
                 </p>
                 <p className={aboutPageStyles.paragraph}>
                   Além da tecnologia, sou fundador do{" "}
