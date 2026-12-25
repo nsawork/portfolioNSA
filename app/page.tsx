@@ -164,7 +164,7 @@ export default function Homepage(): React.ReactElement {
                   <p className={homePageStyles.article.description}>
                     App de surf com previsão do mar por praia, alertas no
                     celular, sessões com nota dos juízes, conquistas e imagens
-                    para o Instagram. Back-end em .NET, front-end em React e
+                    para o Instagram. Back-end em C# e .NET, front-end em React e
                     publicado na nuvem.
                   </p>
                   <div className={homePageStyles.article.linkContainer}>

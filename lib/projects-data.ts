@@ -39,12 +39,12 @@ export const projects: Project[] = [
     description:
       "App de surf completo: previsão do mar por praia, alertas no celular, sessões com nota dos juízes, conquistas e imagens para o Instagram.",
     detailedDescription:
-      "Aplicativo web (instalável no celular) para surfistas do litoral de SP e SC. Mostra num mapa a previsão de cada pico: altura e período das ondas (modelo Météo-France), vento terral/cruzado/maral (ECMWF), maré, clima, primeira luz e a temperatura da água medida por satélite (NASA MUR), com um fator de ajuste por praia calibrado contra uma referência confiável. O surfista registra as sessões com fotos, e a previsão daquela hora é guardada junto; os amigos curtem, comentam e dão nota como juízes de campeonato. Cada surfista tem um resumo (mês, ano ou tudo) com calendário, recordes e conquistas em selos, e o app gera imagens e vídeos animados para o story e o feed do Instagram direto no celular. Alertas do mar chegam como notificação no iPhone (Web Push). Back-end em .NET com arquitetura em camadas e testes automatizados, publicado com Render, Neon e Vercel.",
+      "Aplicativo web (instalável no celular) para surfistas do litoral de SP e SC. Mostra num mapa a previsão de cada pico: altura e período das ondas (modelo Météo-France), vento terral/cruzado/maral (ECMWF), maré, clima, primeira luz e a temperatura da água medida por satélite (NASA MUR), com um fator de ajuste por praia calibrado contra uma referência confiável. O surfista registra as sessões com fotos, e a previsão daquela hora é guardada junto; os amigos curtem, comentam e dão nota como juízes de campeonato. Cada surfista tem um resumo (mês, ano ou tudo) com calendário, recordes e conquistas em selos, e o app gera imagens e vídeos animados para o story e o feed do Instagram direto no celular. Alertas do mar chegam como notificação no iPhone (Web Push). Back-end em C# (.NET) com arquitetura em camadas e testes automatizados, publicado com Render, Neon e Vercel.",
     image: "/sasurf-waves.jpg",
-    tags: ["FullStack", ".NET", "React", "PostgreSQL", "PWA"],
+    tags: ["FullStack", "C#", ".NET", "React", "PostgreSQL", "PWA"],
     status: "online",
     techStack: [
-      ".NET 10 / ASP.NET Core",
+      "C# / .NET 10 (ASP.NET Core)",
       "Entity Framework Core",
       "PostgreSQL (Neon)",
       "React + TypeScript",
@@ -66,7 +66,7 @@ export const projects: Project[] = [
       "Imagens e vídeos animados para o story e o feed do Instagram",
     ],
     learningOutcomes: [
-      "API REST em .NET com arquitetura em camadas (Domain, Application, Infrastructure)",
+      "API REST em C# com .NET e arquitetura em camadas (Domain, Application, Infrastructure)",
       "236 testes no back-end (xUnit) e 48 no front-end (Vitest)",
       "Login com JWT, refresh token rotativo e limite de tentativas",
       "Integração com APIs de previsão e dados de satélite",

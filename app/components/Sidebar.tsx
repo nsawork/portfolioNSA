@@ -181,15 +181,6 @@ export default function Sidebar(): React.ReactElement {
     };
   }, [isMobileMenuOpen]);
 
-  useEffect(() => {
-    if (!isMobileMenuOpen) return;
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    return () => {
-      document.body.style.overflow = previousOverflow;
-    };
-  }, [isMobileMenuOpen]);
-
   const navItems: {
     href: string;
     label: string;
@@ -478,7 +469,7 @@ export default function Sidebar(): React.ReactElement {
               <div className={s.bottomNavDivider}></div>
               <button
                 onClick={() => setIsMobileMenuOpen(true)}
-                className={s.bottomMenuButton}
+                className={`mobile-menu-toggle ${s.bottomMenuButton}`}
                 aria-label="Open Menu"
               >
                 <MenuIcon className={s.bottomMenuIcon} />

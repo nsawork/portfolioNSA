@@ -667,10 +667,10 @@ export const sidebarStyles = {
     "opacity-100",
 
   mobileOverlayHidden:
-    "opacity-0 pointer-events-none",
+    "opacity-0 pointer-events-none invisible",
 
   mobileOverlayBg:
-    "absolute inset-0 bg-black transition-opacity duration-300",
+    "absolute inset-0 bg-black transition-opacity duration-300 touch-none",
 
   mobileOverlayBgVisible:
     "opacity-50",

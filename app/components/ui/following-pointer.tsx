@@ -39,18 +39,17 @@ export const FollowerPointerCard = ({
   };
 
   const handleMouseEnter = () => {
-    setIsInside(true);
+    // Só em aparelho com mouse: no celular, mostrar o ponteiro no 1º toque fazia o iPhone ignorar o clique
+    // (era preciso tocar duas vezes para abrir o projeto).
+    if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) setIsInside(true);
   };
   return (
     <div
       onMouseLeave={handleMouseLeave}
       onMouseEnter={handleMouseEnter}
       onMouseMove={handleMouseMove}
-      style={{
-        cursor: "none",
-      }}
       ref={ref}
-      className={cn("relative", className)}
+      className={cn("relative [@media(hover:hover)_and_(pointer:fine)]:cursor-none", className)}
     >
       <AnimatePresence>
         {isInside && <FollowPointer x={x} y={y} title={title} />}
