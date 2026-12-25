@@ -141,7 +141,7 @@ export default function Homepage(): React.ReactElement {
                     disableRemotePlayback
                     style={homePageStyles.article.videoStyles}
                   >
-                    <source src="/videos/sasurfvideo.mp4" type="video/mp4" />
+                    <source src="/videos/sasurf-waves.mp4" type="video/mp4" />
                     Seu navegador não suporta a tag de vídeo.
                   </video>
                 </div>
@@ -159,18 +159,20 @@ export default function Homepage(): React.ReactElement {
 
                     <span>Projeto em Destaque</span>
                   </div>
-                  <h3 className={homePageStyles.article.title}>2026</h3>
+                  <h3 className={homePageStyles.article.title}>Sá Surf Waves</h3>
 
                   <p className={homePageStyles.article.description}>
-                    Uma análise sincera de 2026. O vídeo acima mostra alguns dos
-                    principais projetos e momentos da minha jornada.
+                    App de surf com previsão do mar por praia, alertas no
+                    celular, sessões com nota dos juízes, conquistas e imagens
+                    para o Instagram. Back-end em .NET, front-end em React e
+                    publicado na nuvem.
                   </p>
                   <div className={homePageStyles.article.linkContainer}>
                     <Link
-                      href="/projects"
+                      href="/projects/sa-surf-waves"
                       className={homePageStyles.article.link}
                     >
-                      <span>Veja meus Projetos</span>
+                      <span>Ver o projeto</span>
 
                       <svg
                         className={homePageStyles.article.linkIcon}

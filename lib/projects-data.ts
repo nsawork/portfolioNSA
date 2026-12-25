@@ -32,6 +32,55 @@ export interface Project {
  */
 export const projects: Project[] = [
   {
+    id: "9",
+    title: "Sá Surf Waves: Previsão do Mar e Sessões de Surf",
+    video: "/videos/sasurf-waves.mp4",
+    slug: "sa-surf-waves",
+    description:
+      "App de surf completo: previsão do mar por praia, alertas no celular, sessões com nota dos juízes, conquistas e imagens para o Instagram.",
+    detailedDescription:
+      "Aplicativo web (instalável no celular) para surfistas do litoral de SP e SC. Mostra num mapa a previsão de cada pico: altura e período das ondas (modelo Météo-France), vento terral/cruzado/maral (ECMWF), maré, clima, primeira luz e a temperatura da água medida por satélite (NASA MUR), com um fator de ajuste por praia calibrado contra uma referência confiável. O surfista registra as sessões com fotos, e a previsão daquela hora é guardada junto; os amigos curtem, comentam e dão nota como juízes de campeonato. Cada surfista tem um resumo (mês, ano ou tudo) com calendário, recordes e conquistas em selos, e o app gera imagens e vídeos animados para o story e o feed do Instagram direto no celular. Alertas do mar chegam como notificação no iPhone (Web Push). Back-end em .NET com arquitetura em camadas e testes automatizados, publicado com Render, Neon e Vercel.",
+    image: "/sasurf-waves.jpg",
+    tags: ["FullStack", ".NET", "React", "PostgreSQL", "PWA"],
+    status: "online",
+    techStack: [
+      ".NET 10 / ASP.NET Core",
+      "Entity Framework Core",
+      "PostgreSQL (Neon)",
+      "React + TypeScript",
+      "Vite + Tailwind CSS",
+      "MapLibre",
+      "Open-Meteo (Météo-France, ECMWF)",
+      "NASA MUR (temperatura da água)",
+      "Cloudinary",
+      "Web Push + PWA",
+      "Render + Vercel",
+      "GitHub Actions (CI)",
+    ],
+    features: [
+      "Mapa com a previsão de 27 picos: ondas, vento, maré, clima e água",
+      "Alertas do mar no celular (melhor hora, 1 metrão, Uaradei)",
+      "Sessões com fotos, curtidas, comentários e nota dos juízes",
+      "Resumo do surfista por mês, ano ou tudo, com calendário e recordes",
+      "Conquistas em selos (sessões, horas, picos, ondas, constância)",
+      "Imagens e vídeos animados para o story e o feed do Instagram",
+    ],
+    learningOutcomes: [
+      "API REST em .NET com arquitetura em camadas (Domain, Application, Infrastructure)",
+      "236 testes no back-end (xUnit) e 48 no front-end (Vitest)",
+      "Login com JWT, refresh token rotativo e limite de tentativas",
+      "Integração com APIs de previsão e dados de satélite",
+      "Notificações Web Push e app instalável (PWA)",
+      "Deploy com Render, Neon e Vercel e CI no GitHub Actions",
+    ],
+    links: {
+      visit: "https://sasurfwaves.vercel.app",
+      github: "https://github.com/nsawork/sasurfco",
+    },
+    author: "Sá Surf Waves",
+    authorAvatar: "/Hexagonal.png",
+  },
+  {
     id: "2",
     title: "MyCash: Controle de Despesas (TCC)",
     video: "/videos/mycash-tcc.mp4",
